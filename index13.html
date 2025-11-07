@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Mercedes G-Class</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, black 60%, gold 40%);
+            color: white;
+            height: 100vh;
+        }
+
+        /* Navbar */
+        .navbar{
+            background-color: rgba(0,0,0,0.9);
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+        }
+
+        .navbar span{
+            color: gold;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navlinks{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navlinks li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        .navlinks li a:hover{
+            color: gold;
+        }
+
+        /* Sign In Container */
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: calc(100vh - 70px);
+            text-align: center;
+        }
+
+        .container h1{
+            color: gold;
+            margin-bottom: 20px;
+            font-size: 40px;
+        }
+
+        .signin-box{
+            background-color: rgba(0,0,0,0.8);
+            padding: 40px 30px;
+            border-radius: 10px;
+            width: 320px;
+            box-shadow: 0 0 15px rgba(255,215,0,0.3);
+        }
+
+        .signin-box label{
+            display: block;
+            text-align: left;
+            color: #ccc;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .signin-box input{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #222;
+            color: white;
+        }
+
+        .signin-box input:focus{
+            outline: 1px solid gold;
+        }
+
+        .signin-box button{
+            width: 100%;
+            padding: 10px;
+            background-color: gold;
+            color: black;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .signin-box button:hover{
+            background-color: white;
+        }
+
+        .signin-box p{
+            margin-top: 15px;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .signin-box a{
+            color: gold;
+            text-decoration: none;
+        }
+
+        .signin-box a:hover{
+            text-decoration: underline;
+        }
+
+        footer{
+            background-color: black;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#"><span>Mercedes G-Class</span></a>
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index10.html">Contact Us</a></li>
+            <li><a href="index11.html">About Us</a></li>
+            <li><a href="index12.html">Services</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sign In Form -->
+    <div class="container">
+        <h1>Sign In</h1>
+        <div class="signin-box">
+            <form>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <button type="submit">Sign In</button>
+
+                <p>Don't have an account? <a href="#">Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Mercedes-Benz | Crafted for Excellence
+    </footer>
+
+</body>
+</html>

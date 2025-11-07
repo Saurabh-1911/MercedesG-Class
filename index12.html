@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Mercedes G-Class</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, black 60%, gold 40%);
+            color: white;
+        }
+
+        /* Navbar */
+        .navbar{
+            background-color: rgba(0,0,0,0.9);
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+        }
+
+        .navbar span{
+            color: gold;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navlinks{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navlinks li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        .navlinks li a:hover{
+            color: gold;
+        }
+
+        .buttons{
+            display: flex;
+            gap: 10px;
+        }
+
+        .buttons button{
+            background-color: gold;
+            border: none;
+            padding: 6px 15px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .buttons button:hover{
+            background-color: white;
+        }
+
+        /* Main Section */
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 100px 20px 50px 20px;
+            text-align: center;
+        }
+
+        .container h1{
+            color: gold;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .container p{
+            max-width: 800px;
+            color: #ddd;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Service Boxes */
+        .services{
+            margin-top: 60px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .service-box{
+            background-color: rgba(0,0,0,0.8);
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255,215,0,0.3);
+            text-align: center;
+        }
+
+        .service-box img{
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .service-box h3{
+            color: gold;
+            margin-bottom: 10px;
+        }
+
+        .service-box p{
+            color: #ccc;
+            font-size: 15px;
+        }
+
+        footer{
+            background-color: black;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#"><span>Mercedes G-Class</span></a>
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index10.html">Contact Us</a></li>
+            <li><a href="index11.html">About Us</a></li>
+            <li><a href="index12.html" style="color: gold;">Services</a></li>
+        </ul>
+
+                <div class="button">
+            <button class="navbutton" style="padding: 2px;"><a href="index13.html" >Sign In</a></button>
+            <button class="navbutton" style="padding: 2px;"><a href="index14.html">Book Now</a></button>
+        </div>
+    </nav>
+
+    <!-- Main Section -->
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>
+            At Mercedes-Benz, we provide top-quality services to ensure your G-Class 
+            performs at its best. From expert maintenance to custom detailing, 
+            our certified team keeps your G-Wagon running like new.
+        </p>
+
+        <div class="services">
+            <div class="service-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/3394/3394078.png" alt="Maintenance Icon">
+                <h3>Regular Maintenance</h3>
+                <p>Keep your G-Wagon performing perfectly with expert engine checks, oil changes, and tune-ups.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/2833/2833464.png" alt="Cleaning Icon">
+                <h3>Luxury Detailing</h3>
+                <p>Experience that new-car feel again with our premium interior and exterior detailing service.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/2991/2991106.png" alt="Customization Icon">
+                <h3>Custom Upgrades</h3>
+                <p>From performance parts to luxury interiors — personalize your G-Class your way.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Support Icon">
+                <h3>24/7 Support</h3>
+                <p>We’re always available for roadside help or expert guidance — anytime, anywhere.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Mercedes-Benz | Excellence in Every Drive
+    </footer>
+
+</body>
+</html>

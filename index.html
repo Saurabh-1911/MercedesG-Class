@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes G-Wagon</title>
+    <link rel="stylesheet" href="styles3.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #000000 60%, #c0a800 40%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            width: 100%;
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 60px;
+            background-color: rgba(0, 0, 0, 0.8);
+            position: fixed;
+            top: 0;
+            z-index: 10;
+        }
+
+        .navbar h1 {
+            font-size: 28px;
+            color: #FFD700;
+            letter-spacing: 2px;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .navbar ul li a:hover {
+            color: #FFD700;
+        }
+
+        /* Main container */
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            padding-top: 80px;
+        }
+
+        .first-div {
+            width: 50%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0 80px;
+        }
+
+        .first-div h2 {
+            font-size: 60px;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+
+        .first-div p {
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .first-div button {
+            background-color: #FFD700;
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .first-div button:hover {
+            background-color: #fff;
+            color: #000;
+            transform: scale(1.05);
+        }
+
+        .second-div {
+            width: 50%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .second-div img {
+            width: 90%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0px 10px 20px rgba(255, 215, 0, 0.4);
+            transition: transform 0.5s ease;
+        }
+
+        .second-div img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000;
+            color: #ccc;
+            letter-spacing: 1px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <h1>G-Wagon</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index10.html">Contact Us</a></li>
+            <li><a href="index11.html">About Us</a></li>
+            <li><a href="index12.html">Services</a></li>
+        </ul>
+
+        <div class="button">
+            <button class="navbutton" style="padding: 2px;"><a href="index13.html" >Sign In</a></button>
+            <button class="navbutton" style="padding: 2px;"><a href="index14.html">Book Now</a></button>
+        </div>
+    </div>
+
+
+
+    <div class="container">
+        <div class="first-div">
+            <h2>Mercedes G-Class</h2>
+            <p>Experience the power, luxury, and legacy of the iconic Mercedes Benz G-Wagon. Designed for adventure, perfected for the streets the G-Class redefines what it means to drive in style.</p>
+            <button><a>Explore More</a></button>
+        </div>
+        <div class="second-div">
+            <img src="wgwagon.png" alt="G-Wagon Car" style="margin-bottom: 80px;">
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Mercedes-Benz | The G-Class Experience
+    </footer>
+
+</body>
+</html>

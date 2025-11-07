@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Mercedes G-Class</title>
+    <link rel="stylesheet" href="styles2.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #000 60%, #c0a800 40%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+            width: 100%;
+            height: 70px;
+            background-color: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar a span {
+            color: #FFD700;
+            font-size: 28px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .navlinks {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navlinks li a {
+            text-decoration: none;
+            color: white;
+            font-size: 17px;
+            transition: color 0.3s ease;
+        }
+
+        .navlinks li a:hover {
+            color: #FFD700;
+        }
+
+        .button {
+            display: flex;
+            gap: 10px;
+        }
+
+        .navbutton {
+            background-color: #FFD700;
+            border: none;
+            padding: 8px 20px;
+            font-size: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .navbutton:hover {
+            background-color: #fff;
+            transform: scale(1.05);
+        }
+
+        /* Main Container */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            padding: 140px 80px;
+            min-height: 100vh;
+        }
+
+        .first-div {
+            flex: 1;
+            min-width: 300px;
+            padding-right: 40px;
+        }
+
+        .first-div h1 {
+            font-size: 50px;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+
+        .first-div p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #ccc;
+        }
+
+        .second-div {
+            flex: 1;
+            text-align: center;
+        }
+
+        .second-div img {
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Contact Form Section */
+        .contact-section {
+            width: 100%;
+            background: #111;
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 40px;
+            color: #FFD700;
+            margin-bottom: 40px;
+        }
+
+        .contact-form {
+            max-width: 700px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            background: #222;
+            border: 1px solid #444;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: 0.3s ease;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #FFD700;
+            outline: none;
+        }
+
+        .contact-form button {
+            background-color: #FFD700;
+            color: #000;
+            font-size: 18px;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: #fff;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #000;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#"><span>Mercedes G-Class</span></a>
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index10.html" style="color: #FFD700;">Contact Us</a></li>
+            <li><a href="index11.html">About Us</a></li>
+            <li><a href="index12.html">Services</a></li>
+        </ul>
+
+        <div class="button">
+            <button class="navbutton" style="padding: 2px;">Sign In</button>
+            <button class="navbutton" style="padding: 2px;">Book Now</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="first-div">
+            <h1>Contact Us</h1>
+            <p>
+                Have a question about the Mercedes G-Class or want to book a test drive?  
+                Our team is here to help you experience the luxury, performance, and innovation of Mercedes-Benz.  
+                Fill out the form below or visit your nearest Mercedes showroom to connect with our experts.
+            </p>
+        </div>
+
+        <div class="second-div">
+            <img src="https://bluesky-cogcms-prodb.cdn.imgeng.in/media/mufbsx5y/mercedes-benz-eqe-suv.jpg?width=540" alt="Mercedes G-Class" style="height: 200px; width: 300px;">
+        </div>
+    </div>
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+        <h2>Get in Touch</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Mercedes-Benz | Crafted for Excellence
+    </footer>
+</body>
+</html>

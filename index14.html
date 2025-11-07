@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now | Mercedes G-Class</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, black 60%, gold 40%);
+            color: white;
+        }
+
+        /* Navbar */
+        .navbar{
+            background-color: rgba(0,0,0,0.9);
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+        }
+
+        .navbar span{
+            color: gold;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navlinks{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navlinks li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        .navlinks li a:hover{
+            color: gold;
+        }
+
+        .buttons{
+            display: flex;
+            gap: 10px;
+        }
+
+        .buttons button{
+            background-color: gold;
+            border: none;
+            padding: 6px 15px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .buttons button:hover{
+            background-color: white;
+        }
+
+        /* Book Now Section */
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .container h1{
+            color: gold;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .container p{
+            max-width: 800px;
+            color: #ddd;
+            line-height: 1.6;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+        /* Booking Form */
+        .booking-form{
+            background-color: rgba(0,0,0,0.8);
+            padding: 40px 30px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 0 15px rgba(255,215,0,0.3);
+            text-align: left;
+        }
+
+        .booking-form label{
+            display: block;
+            margin-bottom: 5px;
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        .booking-form input,
+        .booking-form select,
+        .booking-form textarea{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #222;
+            color: white;
+        }
+
+        .booking-form input:focus,
+        .booking-form select:focus,
+        .booking-form textarea:focus{
+            outline: 1px solid gold;
+        }
+
+        .booking-form button{
+            width: 100%;
+            padding: 10px;
+            background-color: gold;
+            color: black;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .booking-form button:hover{
+            background-color: white;
+        }
+
+        footer{
+            background-color: black;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#"><span>Mercedes G-Class</span></a>
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index10.html">Contact Us</a></li>
+            <li><a href="index11.html">About Us</a></li>
+            <li><a href="index12.html">Services</a></li>
+        </ul>
+
+                <div class="button">
+            <button class="navbutton" style="padding: 2px;"><a href="index13.html" >Sign In</a></button>
+            <button class="navbutton" style="padding: 2px;"><a href="index14.html">Book Now</a></button>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <div class="container">
+        <h1>Book Your G-Wagon Experience</h1>
+        <p>
+            Ready to feel the power and luxury of the Mercedes-Benz G-Class?  
+            Fill in your details below and schedule your exclusive test drive or service appointment.
+        </p>
+
+        <form class="booking-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label for="service">Select Service</label>
+            <select id="service" required>
+                <option value="">-- Choose Service --</option>
+                <option value="testdrive">G-Wagon Test Drive</option>
+                <option value="maintenance">Vehicle Maintenance</option>
+                <option value="customization">Customization Request</option>
+                <option value="repair">Repair & Inspection</option>
+            </select>
+
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" required>
+
+            <label for="message">Additional Message</label>
+            <textarea id="message" rows="4" placeholder="Add any special request..."></textarea>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+
+    <footer>
+        © 2025 Mercedes-Benz | Excellence in Every Drive
+    </footer>
+
+</body>
+</html>
